@@ -12,11 +12,13 @@ Bowen's portable Neovim configuration, managed with
 
 ## Install
 
-Clone the repository and run the installer:
+Clone the repository wherever you keep your configuration files, then run the
+installer from the cloned directory:
 
 ```sh
-git clone https://github.com/bluffish/bvim.git ~/code/bvim
-~/code/bvim/install.sh
+git clone https://github.com/bluffish/bvim.git
+cd bvim
+./install.sh
 nvim
 ```
 
@@ -43,8 +45,9 @@ want live text search.
 
 ## Update
 
+From the cloned repository:
+
 ```sh
-cd ~/code/bvim
 git pull
 ```
 
