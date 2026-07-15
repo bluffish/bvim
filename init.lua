@@ -33,6 +33,10 @@ require("lazy").setup({
 
   -- statusline
   { "nvim-lualine/lualine.nvim" },
+}, {
+  performance = {
+    cache = { enabled = false },
+  },
 })
 
 
